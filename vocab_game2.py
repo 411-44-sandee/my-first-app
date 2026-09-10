@@ -40,14 +40,14 @@ def show_result_dialog(ans1, ans2):
 
 
     # ตรวจข้อ 1
-    if u_ans1 == "Pencil ":
+    if u_ans1 == "Pencil":
         st.success("✅ ข้อ 1: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 1: ยังไม่ถูกต้อง (คุณตอบ '{u_ans1}')")
 
     # ตรวจข้อ 2
-    if u_ans2 == "fish":
+    if u_ans2 == "bulb":
         st.success("✅ ข้อ 2: ถูกต้อง")
         score += 1
     else:
@@ -61,7 +61,7 @@ def show_result_dialog(ans1, ans2):
         st.error(f"❌ ข้อ 3: ยังไม่ถูกต้อง (คุณตอบ '{u_ans3}')")
 
     # ตรวจข้อ 4
-    if u_ans2 == "fish":
+    if u_ans2 == "gift":
         st.success("✅ ข้อ 4: ถูกต้อง")
         score += 1
     else:
@@ -94,20 +94,20 @@ st.divider()
 
 # 3. ช่องรับคำตอบ (ใช้ value ผูกกับตัวแปรตรงๆ เพื่อสั่งเคลียร์ได้)
 ans1 = st.text_input(
-    "ข้อ 1: An `a _ _ l e` a day keeps the doctor away. 🍎",
+    "ข้อ 1: I use  `p _ n c _ i l` for write a letter✏️ ",
     value=st.session_state.ans1_val,
 )
 ans2 = st.text_input(
-    "ข้อ 2: Cats love to eat `f _ s h`. 🐟",
+    "ข้อ 2: `b _ l b` gives a light💡",
     value=st.session_state.ans2_val,
 )
 ans3 = st.text_input(
-    "ข้อ 3: Cats love to eat `f _ s h`. 🐟",
+    "ข้อ 3: I cut paper by `s c  _ _ s _ r s`✂️",
     value=st.session_state.ans3_val,
 )
 
 ans4 = st.text_input(
-    "ข้อ 4: Cats love to eat `f _ s h`. 🐟",
+    "ข้อ 4: She gave me a `g _ f t`. 🎁",
     value=st.session_state.ans4_val,
 )
 
